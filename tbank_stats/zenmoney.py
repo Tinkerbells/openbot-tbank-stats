@@ -28,6 +28,7 @@ class Transaction:
     amount_minor: int
     category: str
     transfer: bool
+    identity: str = ''
 
 
 @dataclass(frozen=True)

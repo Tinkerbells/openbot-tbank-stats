@@ -76,7 +76,7 @@ def evening(snapshot: Snapshot, plan_path: Path, as_of: date) -> dict:
     if card is not None and card['days_until_due'] is not None and card['days_until_due'] <= 3:
         action = 'verify_minimum_payment'
     elif not fresh:
-        action = 'refresh_zenmoney_sync'
+        action = 'refresh_statement'
     elif card is None:
         action = 'record_credit_card_snapshot'
     elif budget is None:

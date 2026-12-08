@@ -100,7 +100,7 @@ class Evening(unittest.TestCase):
         report = evening(stale, self.plan, date(2026, 2, 8))
         self.assertFalse(report['confirmed_today'])
         self.assertIsNone(report['monthly_budget']['remaining_minor'])
-        self.assertEqual(report['next_action'], 'refresh_zenmoney_sync')
+        self.assertEqual(report['next_action'], 'refresh_statement')
 
     def test_due_card_wins_over_stale_data(self):
         snapshot = Snapshot((), '2026-02-07', 'RUB')
@@ -140,6 +140,7 @@ class Server(unittest.TestCase):
                 environment = {key: value for key, value in os.environ.items()
                                if key not in {'ZENMONEY_TOKEN', 'HOME'}}
                 environment['HOME'] = home
+                environment['TBANK_SOURCE'] = 'zenmoney'
                 parameters = StdioServerParameters(command=base[0], args=[*base[1:], 'serve'],
                                                    env=environment)
                 async with stdio_client(parameters) as (read, write):

@@ -1,0 +1,16 @@
+[project]
+name = "openbot-tbank-stats"
+version = "0.1.0"
+description = "Local T-Bank CSV import and read-only spending statistics for OpenBot"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.26,<2", "pydantic>=2.11,<3", "tzdata; sys_platform == 'win32'"]
+
+[project.scripts]
+tbank-stats = "tbank_stats.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tbank_stats"]

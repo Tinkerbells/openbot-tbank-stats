@@ -1,0 +1,14 @@
+{
+  "monthly_budget": {
+    "month": "2026-03",
+    "expected_income_minor": 8000000,
+    "credit_payment_target_minor": 1200000,
+    "reserve_minor": 500000
+  },
+  "credit_card": {
+    "updated_on": "2026-03-01",
+    "debt_minor": 6500000,
+    "minimum_due_minor": 450000,
+    "due_on": "2026-03-25"
+  }
+}

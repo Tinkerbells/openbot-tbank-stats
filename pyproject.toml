@@ -1,7 +1,7 @@
 [project]
 name = "openbot-tbank-stats"
 version = "0.1.0"
-description = "Local T-Bank CSV import and read-only spending statistics for OpenBot"
+description = "T-Bank spending via ZenMoney MCP with an evening credit-card budget digest for OpenBot"
 requires-python = ">=3.10"
 dependencies = ["mcp>=1.26,<2", "pydantic>=2.11,<3", "tzdata; sys_platform == 'win32'"]
 
